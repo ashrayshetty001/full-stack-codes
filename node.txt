@@ -1,0 +1,7 @@
+process
+process.cwd();
+process.release
+process.argv;
+modeule.exports
+const somevalue=require("./jsfile");
+npm install

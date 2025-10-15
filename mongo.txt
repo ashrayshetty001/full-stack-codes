@@ -1,0 +1,16 @@
+mongosh
+ctrl+k -
+show dbs
+show collections
+db.student.insertOne({name:"ashray",usn:21})
+db.student.find()
+db.student.find({usn : {$gt : 20}})//in,or,eq,gte,lt,lte
+db.student.updateOne({name:"ashray"},{$set:{usn:03}})//addfields
+db.student.replaceOne({name:"ashray"},{name:"adithya",usn:03})
+db.student.deleteOne({name:"ashray"})
+dp.dropDatabase()
+const mongodb=require("mongoose");
+mongodb.connect("mongodb:/121.0.0.1/21707/test")
+new mongoose.schema({})
+const User=mongoose.model("User",userSchema)
+const =require("express")

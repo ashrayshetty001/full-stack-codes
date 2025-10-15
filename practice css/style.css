@@ -1,0 +1,121 @@
+/*specificity id>class>element */
+button:hover{
+    background-color: black;
+    color: white;
+    /*transition from one to another
+    transition: property duration time-function delay*/
+    /* transition: background-color 1s ease-in-out 1s;
+    transition: color 1s ease-in-out 1s; */
+    transform: rotate(45deg);
+    transform: scale(1.5);
+    transform: translate(10px);
+    transform:skew(20deg)
+
+}
+button:active{
+    background-color: green;
+    column-rule: yellow;
+}
+/*pseudo class selector*/
+div:nth-of-type(2n){
+    background-color: peachpuff;
+}
+h1{
+    /*Alpha channel:tells opacity of a color*/
+    color: rgba(255, 0,0,0.8) !important;
+    /*opacity for the element*/
+    opacity: 0.9;
+    animation-name: fontanimate;
+    animation-duration: 2s;
+    animation-timing-function: ease-in;
+    animation-delay: 1s;
+    animation-iteration-count: 2;
+    animation-direction: alternate;
+}
+/*pseudo elemnt selector*/
+h1::first-letter{
+    color: green;
+}
+h3::selection{
+    color: grey;
+}
+button{
+    background-color: inherit;
+    height: 50px;
+    width: 100px;
+    border-radius: 50px;
+    /* border-width: 5px;
+    border-style: dotted;
+    border-color: chocolate; */
+    border:5px dotted chocolate;
+    padding: 5px 10px 5px 10px;
+    margin: 5px ;
+    
+
+}
+/* descendent selector */
+nav li{
+    color:red;
+    display: inline;
+    margin: 10px;
+}
+/* sibling combinator */
+p+h3{
+    text-decoration: dashed;
+}
+/* child combinator: only direct descendant */
+ul > li {
+    font-weight: bold;
+}
+/*attribute selector*/
+a[href="/catlyn"]{
+    color:brown;
+}
+/*if same specificity then selector came later is given priority*/
+#header{
+    margin: 5px auto;
+}
+.userinput input{
+    /*box-shaddow:x y blur color*/
+    /*background-image:url("");
+    background-size:cover*/
+    /*position options-static,relative,absolute,fixed,sticky */
+    box-shadow: 2px 2px 5px green;
+    /* display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    align-items:center ;
+    align-self: flex-start;
+    align-content: baseline;
+    flex-basis:100px;
+    flex-grow:1;
+    flex-shrink:1; */
+    /*z-index:1;*/
+}
+.userinput{
+    display:inline-grid;
+    grid-template-columns: 2;
+    grid-template-rows: 1;
+    display: inline-block;
+    /*grid-template-columns:repeat(3,1fr);*/
+    column-gap: 10px;
+    /* grid-column-start:1 ;
+    grid-column-end: 3;
+    grid-column: 1/span 2; 
+    place-items:center;*/
+}
+
+@keyframes fontanimate{
+    from{
+        font-size:20px;
+    }
+    to{
+        font-size: 10px;
+    }
+}
+@media (min-width:400px)and(max-width:600px){/*orientation:landscape,portrait*/
+    *{
+        background-color: azure;
+    }
+}

@@ -1,0 +1,16 @@
+p{
+    color: red;
+    background-color: yellow;
+    width: 50%;
+    font-size: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+caption{
+    text-align: left;
+    font-weight: bolder;
+    text-decoration:wavy red underline;/*underline,overline,linethrough */
+    line-height: 2;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+}

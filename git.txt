@@ -1,0 +1,46 @@
+ls  -list files
+pwd  -print working directoy
+clear  -clear screen
+cd  -change directory
+/  -root directory
+~  -home directory
+mkdir  -make directory
+man  -manual command                 //man -ls
+-l long format
+-a include entries starting with .  
+-la  //hidden files
+touch  -used to create files
+rm  -remove files
+rmdir  -remove empty directory
+rm -rf  -remove any folder           //r -recursive delete    f  -forced delete
+git --version
+git config --global user.name ""
+git config --global user.email ""
+git config --list
+git clone _
+git status
+git add _  //git add .
+git commit -m "some message"
+git push origin main
+
+
+git init
+git remote add origin _
+git remote -v
+git branch
+git branch -M main
+git push origin main
+
+git push -u origin main
+git checkout "branch name"
+git checkout -b "new branch name"
+git checkout -d "branch name"
+git push --set-upstream origin feature
+git diff "branch name"
+git merge "branch name"
+git pull origin main
+git reset "branch name"
+git reset HEAD~1
+git log 
+git reset "hash"
+git reset --hard "hash"

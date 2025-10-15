@@ -1,0 +1,8 @@
+JSON.parse(data);
+JSON.stringify(data);
+
+//API testing tools
+hoppscotch
+Postman
+
+AJAX  -asynchronous javascript and XML

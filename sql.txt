@@ -1,0 +1,43 @@
+CREATE DATABASE college;//IF NOT EXISTS
+DROP DATABASE college;//IF EXISTS
+USE college;
+CREATE TABLE student(usn INT,name VARCHAR(30),CONSTRAINT usncheck CHECK (usn>0 AND usn<100),PRIMARY KEY (usn),tid INT,FOREIGN KEY (tid) REFERENCES teacher(id));//UNSIGNED
+INSERT INTO student VALUES (1,as),(2,ab);
+SELECT * FROM student;//DISTINCT
+SHOW DATABASES:
+SHOW TABLES;
+//constraints NOT NULL,UNIQUE,DEFAULT 0,
+SELECT * FROM student WHERE age>=18;
+//AND,OR,BETWEEN,IN,NOT,LIMIT,order By colname ASC DESC,GROUP BY colname,HAVING
+//Aggregate functions --count(),sum(),max(),min(),avg()
+//general order
+select
+from 
+where
+groupby
+having 
+orderby
+UPDATE table SET col1=value;
+DELETE FROM table;
+ALTER TABLE table ADD COLUMN colname;//drop,renmae
+ALTER TABLE table CHANGE COLUMN oldcol newcol type constraint;
+ALTER TABLE table MODIFY oldcol type constraint;
+TRUNCATE TABLE table;
+
+const mysql = require('mysql');
+
+const connection = mysql.createConnection({
+    host: 'localhost',        // Host Name
+    user: 'root',            // Database Username
+    password: 'password',        // Database Password
+    database: 'testdb'        // Database Name
+});
+connection.query("query",(err,results)=>{
+});
+connection.end();
+
+cli
+/usr/local/mysql/bin/mysql/ -u root -p
+
+files
+source schema.sql
